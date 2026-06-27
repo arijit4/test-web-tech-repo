@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Realtive poisiton test</title>
+    <style>
+        .relative-layout {
+            background-color: brown;
+            position: relative;
+            right: 20px
+        }
+        .absolute-layout{
+            position: absolute;
+            left: 20px;
+        }
+        p {
+            margin: 0;
+            padding: 0;
+        }
+        body > p {
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="relative-layout">
+        <p>Kire beta</p>
+        <p>tor problem kire?</p>
+        <p>ami bujhlam na, tor problem ki</p>
+    </div>
+    <p>Standard pargraph</p>
+
+    <div class="relative-layout">
+        <div class="absolute-layout">
+            <p>Kire beta</p>
+            <p>tor problem kire?</p>
+            <p>ami bujhlam na, tor problem ki</p>
+        </div>
+    </div>
+</body>
+
+</html>

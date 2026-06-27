@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>WebTech Practice Webpage</title>
+    <style>
+        h1 {
+            font-family: monospace;
+            background-color: yellowgreen;
+            border-width: 4px;
+            border-style: groove;
+            border-color: salmon;
+            border-radius: 12px;
+            padding: 8px;
+        }
+
+        input {
+            margin-top: 4px;
+        }
+
+        input[type="number"] {
+            width: 40px;
+        }
+
+        /* positional  */
+        label,
+        h1 {
+            color: rgb(0, 0, 93)
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Ex1, Page5, Lecture 2</h1>
+        <form>
+            <fieldset>
+                <legend>Registration</legend>
+                <label for="name_input">Name:</label>
+                <input id="name_input" type="text"><br>
+                <hr>
+                <hr>
+
+                <label for="email_input">Email:</label>
+                <input type="email" id="email_input"><br>
+                <hr>
+
+                <label for="user_name_input">User Name:</label>
+                <input type="text" id="user_name_input"><br>
+                <hr>
+
+                <label for="password_input">Password:</label>
+                <input type="password" id="password_input"><br>
+                <hr>
+
+                <label for="c_password_input">Confirm Password:</label>
+                <input type="password" id="c_password_input"><br>
+                <hr>
+
+                <Fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male_radio">
+                    <label for="male_radio">Male</label>
+
+                    <input type="radio" id="female_radio">
+                    <label for="female_radio">Female</label>
+
+                    <input type="radio" id="other_radio">
+                    <label for="other_radio">Other</label>
+                </Fieldset>
+                <hr>
+                <fieldset>
+                    <legend>Date Of Birth</legend>
+
+                    <input type="number" id="day_input" min="1" max="31">
+                    <label for="month_input">/</label>
+                    <input type="number" id="month_input" min="1" max="12">
+                    <label for="year_input">/</label>
+                    <input type="number" id="year_input">
+                    <label>(dd/mm/yyyy)</label>
+                </fieldset>
+            </fieldset>
+
+            <input type="submit" value="Submit">
+            <input type="reset">
+        </form>
+    </div>
+
+    <div>
+        <h1>Ex2, Page5, Lecture 2</h1>
+        <form>
+            <fieldset>
+                <legend>Login</legend>
+                <table>
+                    <tr>
+                        <td>User Name: </td>
+                        <td>
+                            <input type="text" name="username" id="user_name_input2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Password:</td>
+                        <td>
+                            <input type="text" name="username" id="user_name_input2">
+                        </td>
+                    </tr>
+                </table>
+                <hr>
+                <input type="checkbox" id="remember_checkbox"><label for="remember_checkbox">Remember Me</label>
+                <br>
+                <br>
+                <input type="submit"><a style="padding-left: 5px;" href="forgot_password_page.html">Forgot Password?</a>
+            </fieldset>
+        </form>
+    </div>
+
+    <div>
+        <h1></h1>
+
+    </div>
+</body>
+
+</html>

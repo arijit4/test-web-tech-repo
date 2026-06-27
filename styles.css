@@ -1,0 +1,35 @@
+header {
+    background-color: rgba(165, 42, 42, 0.46);
+    padding: 8px;
+    padding-left: 20px;
+    border-radius: 12px;
+}
+
+li,
+ul {
+    font-size: 20px;
+}
+
+* {
+    font-family: monospace;
+}
+
+img {
+    border-radius: 24px;
+    width: 400px;
+    height: auto;
+}
+
+.section-div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+body {
+    background-color: rgba(255, 192, 203, 0.577);
+}
+
+div+div {
+    padding-top: 18px;
+}
